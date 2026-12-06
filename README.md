@@ -122,7 +122,7 @@ Deep links: `?page=3&case=QM-2026-001`.
 
 Sample uploads: `data/sample_8d_reports/` (TXT, plus PDF/DOCX of cases 001 and 004) and `data/sample_inspections/`.
 
-## 13. Testing
+## 12. Testing
 ```powershell
 python -m pytest tests -q
 ```
@@ -131,7 +131,7 @@ HTTP errors), feedback storage and retrieval, proof that stored feedback changes
 validation, recurrence detection including false-positive guards, benchmark scoring logic (with fake evaluators), and headless UI runs of
 all five pages plus the end-to-end demo workflow. Last local run before upload: 66 passed.
 
-## 14. Known limitations
+## 13. Known limitations
 - Live Gemini/OpenRouter calls are untested against the real services; model names are configurable.
 - Demonstration mode analyses only the bundled sample reports (matched by text) and adapts only a few findings to feedback.
 - The benchmark needs a live key; no detection rate has been measured.
