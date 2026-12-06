@@ -118,18 +118,7 @@ The database (`qm8d.sqlite`) is created and seeded with synthetic data on first 
 The sidebar shows **LIVE AI** or **DEMONSTRATION MODE**, and "Reset demo data" restores the original dataset.
 Deep links: `?page=3&case=QM-2026-001`.
 
-## 12. Demo walkthrough (about five minutes; works with or without a key)
-| # | Do this | You see |
-|---|---|---|
-| 1 | **Dashboard** → *Cases awaiting your action* → **Open 8D analysis** on `QM-2026-001` (ABC Automotive Components, Brake Assembly, surface cracks) | KPIs from the database |
-| 2 | On **8D Report Analysis**, expand *Extracted text* | The supplier's report (employee error, retraining) |
-| 3 | Click **Analyse Report** | Seven assessments: root cause *Needs Improvement*, corrective action *Inadequate*, detection *Insufficient Information*; quotes marked "found in document" |
-| 4 | Read *Recommended questions for the supplier* | 6 targeted questions |
-| 5 | Open **Corrective Action Effectiveness** → **Edit** (*Needs Improvement*) or **Reject** → comment: *"Do not automatically classify retraining as inadequate. Evaluate whether it is supported by process-level controls and effectiveness evidence."* → **Save review** | Engineer decision box, distinct from the blue AI box |
-| 6 | Go to case `QM-2026-004` (Sigma, Door Seal) → **Analyse Report** | *Historical feedback used* lists your comment; Corrective Action moves *Inadequate → Needs Improvement* with an influence note. Untick *Apply historical engineer feedback* and re-run to see the original rating |
-| 7 | **Inspection Monitoring** | Alert for closed case `QM-2025-014`: 7.7% → 0.8% → 7.6%, p < 0.0001, explanation, next steps. Nordic Fasteners: low-volume increase, insufficient evidence |
-| 8 | *Upload new inspection records* → **Load the sample file instead** → **Import** | Two more crack lots strengthen the alert |
-| 9 | **Dashboard → Impact & Evaluation**; **Feedback History** | Illustrative 45–60 vs 15–20 min targets (labelled as targets); benchmark panel; all decisions and influenced evaluations |
+
 
 Sample uploads: `data/sample_8d_reports/` (TXT, plus PDF/DOCX of cases 001 and 004) and `data/sample_inspections/`.
 
