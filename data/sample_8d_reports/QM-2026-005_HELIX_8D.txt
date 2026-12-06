@@ -1,0 +1,30 @@
+8D REPORT - SUPPLIER CORRECTIVE ACTION
+Supplier: Helix Electronics
+Material: Wire Harness (WH-77)
+Quality Case: QM-2026-005
+Supplier 8D No.: HEX-8D-0458
+Report Date: 2026-03-12
+
+D1 - Team
+Quality Engineer, Crimp Process Technician, Tooling Engineer.
+
+D2 - Problem Description
+Customer pull-force testing found 9 of 60 tested wire harnesses with crimp pull-force below the 80 N minimum on the pin 4 terminal. The failures came from lot WH-2602-F.
+
+D3 - Containment Actions
+Harnesses from lot WH-2602-F were put on hold.
+
+D4 - Root Cause
+The crimp height on applicator A-12 had drifted above the allowed range because the applicator anvil was worn. Crimp cross-sections of three failed samples showed insufficient wire compression and the crimp height measured 1.12 mm against the specification of 1.00 +/- 0.05 mm. Pull-force data of the failed samples ranged from 52 N to 74 N.
+
+D5 - Corrective Action
+Applicator A-12 was replaced with a new one and the anvil wear limit was added to the tooling checklist. Crimp height is now checked every two hours with a micrometer and recorded.
+
+D6 - Implementation
+Applicator replacement was completed on 2026-03-10.
+
+D7 - Preventive Action
+Applicator wear inspection will be added to the weekly preventive maintenance plan for all crimp presses.
+
+D8 - Closure
+The supplier requests closure of the 8D.

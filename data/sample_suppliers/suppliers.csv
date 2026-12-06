@@ -1,0 +1,6 @@
+supplier_id,name,country,commodity,contact,quality_score
+SUP-001,ABC Automotive Components,India,Forged brake components,quality@abc-auto.example,78
+SUP-002,Delta Precision Castings,Germany,Aluminium die castings,sqe@delta-castings.example,91
+SUP-003,Nordic Fasteners GmbH,Sweden,Threaded fasteners,quality@nordic-fasteners.example,86
+SUP-004,Sigma Rubber & Seals Ltd,United Kingdom,Extruded rubber seals,qa@sigma-seals.example,72
+SUP-005,Helix Electronics,Poland,Wire harnesses and connectors,qa@helix-electronics.example,83

@@ -1,0 +1,30 @@
+8D REPORT - SUPPLIER CORRECTIVE ACTION
+Supplier: ABC Automotive Components
+Material: Brake Assembly (BA-4410)
+Quality Case: QM-2025-014
+Supplier 8D No.: ABC-8D-0291
+Report Date: 2026-02-04
+
+D1 - Team
+Quality Manager, Heat-Treatment Supervisor, Metallurgical Lab Technician, Forging Shop Lead.
+
+D2 - Problem Description
+In lot BA-2511-A, 61 of 500 inspected brake assembly housings had surface cracks on the mounting flange, detected at incoming inspection on 2025-12-08.
+
+D3 - Containment Actions
+All 4,000 housings from lots BA-2511-A and BA-2511-B were blocked (2,600 at the supplier, 1,400 at the customer). 100% visual and dye-penetrant sorting at the supplier found 188 cracked pieces, which were scrapped.
+
+D4 - Root Cause
+The cracks originate during quenching. The polymer quenchant concentration in the quench tank had drifted to 14% against a specification of 18-22%, which increased the cooling rate and caused thermal stress cracking. Concentration was last checked 3 weeks before the event. Metallographic sections of three cracked parts showed cracks following quench-stress patterns.
+
+D5 - Corrective Action
+The quenchant was restored to 20%. A weekly refractometer concentration check with a control chart was introduced and the furnace load profile was re-validated.
+
+D6 - Implementation
+Completed 2026-02-01.
+
+D7 - Preventive Action
+The control plan was updated to include quenchant concentration with reaction limits. Quench tank checks are added to the shift audit.
+
+D8 - Closure
+The supplier will report crack rates for the next three delivered lots.

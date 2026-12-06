@@ -1,0 +1,30 @@
+8D REPORT - SUPPLIER CORRECTIVE ACTION
+Supplier: ABC Automotive Components
+Material: Brake Assembly (BA-4410)
+Quality Case: QM-2026-001
+Supplier 8D No.: ABC-8D-0317
+Report Date: 2026-03-02
+
+D1 - Team
+Quality Manager, Production Supervisor, Forging Shop Lead.
+
+D2 - Problem Description
+During incoming inspection on 2026-02-20, 38 of 500 brake assembly housings (lot BA-2602-B) showed surface cracks on the mounting flange. The defect was reported by the customer's inspection team.
+
+D3 - Containment Actions
+The remaining stock was blocked. Suspect parts were returned. We have informed production to be more careful.
+
+D4 - Root Cause
+The defect occurred because an employee made a mistake during manufacturing. The operator on the night shift was negligent and did not handle the parts correctly after forging.
+
+D5 - Corrective Action
+All operators will receive additional training on correct handling of forged components. A reminder notice has been placed in the production area.
+
+D6 - Implementation
+Training will be completed by 2026-03-31.
+
+D7 - Preventive Action
+Monthly employee training sessions will be conducted to maintain awareness of quality requirements.
+
+D8 - Closure
+The report is submitted for approval. We consider the issue resolved after training is completed.

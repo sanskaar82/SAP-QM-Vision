@@ -1,0 +1,33 @@
+8D REPORT - SUPPLIER CORRECTIVE ACTION
+Supplier: Delta Precision Castings
+Material: Engine Mount Bracket (EMB-310)
+Quality Case: QM-2026-003
+Supplier 8D No.: DPC-8D-2211
+Report Date: 2026-03-09
+
+D1 - Team
+Quality Manager, Die-Casting Process Engineer, Maintenance Lead, Metallurgist, Operator representative.
+
+D2 - Problem Description
+On 2026-02-26, X-ray inspection at the customer found gas porosity above the 0.5 mm acceptance limit in 31 of 400 sampled engine mount brackets (lot EMB-2602-C), concentrated at the bolt boss.
+
+D3 - Containment Actions
+All 6,200 brackets from lots EMB-2602-B and EMB-2602-C (3,800 at the supplier, 1,400 in transit, 1,000 at the customer) were quarantined. The supplier stock was 100% X-ray sorted and 412 pieces were scrapped. Replacement lots shipped with a certificate of 100% X-ray inspection.
+
+D4 - Root Cause
+Gas porosity was caused by insufficient vacuum level during die filling. The vacuum valve on die 4 had a worn seat that allowed leakage, and a partly blocked cooling channel increased the die temperature at the bolt boss, which slowed the solidification and let the trapped gas collect there. Evidence: vacuum logs show levels of 120-180 mbar on the affected shots versus the 50 mbar set point. Thermal imaging showed the bolt boss 38 C hotter than the specification. A designed experiment confirmed that vacuum above 100 mbar combined with die temperature above 230 C reproduced the porosity (porosity found in 9 of 10 trial parts). Cross-sections of failed parts showed gas pores with smooth walls, which is consistent with trapped gas rather than shrinkage.
+
+D4b - Why the defect escaped
+Final inspection used a sampling X-ray plan of 1 part in 50. The porosity occurred in clusters during the 40 minutes after the valve leak began, so the sample plan had a low probability of catching it. The valve leak was not detected because vacuum level was recorded but had no alarm limit.
+
+D5 - Corrective Action
+The worn vacuum valve seat was replaced and the cooling channel was cleaned. A vacuum alarm with an automatic shot-reject interlock was installed at 100 mbar. Die temperature at the bolt boss is now monitored with a thermocouple with an alarm limit.
+
+D6 - Implementation and Effectiveness
+Actions were completed on 2026-03-05. Three consecutive production lots (600 parts each) were 100% X-ray inspected and showed 0 parts with porosity above the limit. Vacuum Cpk for the following 5 days was 1.8.
+
+D7 - Preventive Action
+The process FMEA for all vacuum die-casting dies was updated. A preventive maintenance interval for vacuum valve seats was introduced (every 40,000 shots), and the same alarm interlock will be rolled out to dies 1-3 and 5-6 by 2026-04-30. The sampling plan is changed to 100% X-ray for the first 2 hours after any die or valve maintenance.
+
+D8 - Closure
+Effectiveness will be reviewed again after 3 months. Lessons learned were shared with the other casting plants of the group.

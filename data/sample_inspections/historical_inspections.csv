@@ -1,0 +1,23 @@
+supplier_id,case_id,material,inspection_date,lot_number,inspected_qty,defective_qty,defect_type,defect_description
+SUP-001,QM-2025-014,Brake Assembly,2026-01-05,BA-2601-A,500,45,Surface Crack,Surface cracks on brake assembly mounting flange
+SUP-001,QM-2025-014,Brake Assembly,2026-01-20,BA-2601-B,500,32,Surface Crack,Surface cracks on brake assembly mounting flange
+SUP-001,QM-2025-014,Brake Assembly,2026-02-05,BA-2602-A,500,4,Surface Crack,Surface cracks on brake assembly mounting flange
+SUP-001,QM-2025-014,Brake Assembly,2026-02-20,BA-2602-B,500,38,Surface Crack,Hairline cracks visible on the surface of brake assembly flange
+SUP-001,,Brake Assembly,2026-01-10,BA-2601-A,300,3,Edge Burr,Sharp edge burrs on brake assembly bracket
+SUP-001,,Brake Assembly,2026-02-08,BA-2602-A,300,2,Edge Burr,Sharp edge burrs on brake assembly bracket
+SUP-001,,Brake Assembly,2026-02-22,BA-2602-B,300,3,Edge Burr,Sharp edge burrs on brake assembly bracket
+SUP-003,QM-2025-021,M10 Flange Bolt,2025-12-02,FB-2510-D,200,17,Thread Damage,Flattened thread crests on M10 flange bolt
+SUP-003,QM-2025-021,M10 Flange Bolt,2025-12-16,FB-2511-A,200,9,Thread Damage,Flattened thread crests on M10 flange bolt
+SUP-003,QM-2025-021,M10 Flange Bolt,2026-01-20,FB-2601-A,200,0,Thread Damage,Flattened thread crests on M10 flange bolt
+SUP-003,QM-2025-021,M10 Flange Bolt,2026-02-03,FB-2601-B,200,1,Thread Damage,Flattened thread crests on M10 flange bolt
+SUP-003,QM-2025-021,M10 Flange Bolt,2026-03-10,FB-2603-A,50,3,Thread Damage,Damaged threads found on M10 flange bolt
+SUP-002,QM-2026-003,Engine Mount Bracket,2026-01-28,EMB-2601-C,400,9,Porosity,Gas porosity at bolt boss of engine mount bracket
+SUP-002,QM-2026-003,Engine Mount Bracket,2026-02-12,EMB-2602-A,400,14,Porosity,Gas porosity at bolt boss of engine mount bracket
+SUP-002,QM-2026-003,Engine Mount Bracket,2026-02-26,EMB-2602-C,400,31,Porosity,Gas porosity at bolt boss of engine mount bracket
+SUP-002,QM-2026-003,Engine Mount Bracket,2026-03-12,EMB-2603-A,400,0,Porosity,Gas porosity at bolt boss of engine mount bracket
+SUP-004,QM-2026-004,Door Seal Profile,2026-02-10,DS-2602-B,800,6,Dimensional,Cross-section height out of tolerance
+SUP-004,QM-2026-004,Door Seal Profile,2026-03-03,DS-2603-A,800,120,Dimensional,Cross-section height out of tolerance
+SUP-004,QM-2026-004,Door Seal Profile,2026-03-18,DS-2603-C,800,5,Dimensional,Cross-section height out of tolerance
+SUP-005,QM-2026-005,Wire Harness,2026-02-14,WH-2602-D,60,1,Crimp Pull Force,Crimp pull-force below minimum on terminal
+SUP-005,QM-2026-005,Wire Harness,2026-02-28,WH-2602-F,60,9,Crimp Pull Force,Crimp pull-force below minimum on terminal
+SUP-005,QM-2026-005,Wire Harness,2026-03-15,WH-2603-A,120,1,Crimp Pull Force,Crimp pull-force below minimum on terminal

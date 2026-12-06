@@ -1,0 +1,186 @@
+[
+  {
+    "id": "EV-S1",
+    "note": "Clean control: strong report",
+    "planted": [],
+    "human_error_explained": false,
+    "context": {
+      "case_id": "EV-S1",
+      "supplier_name": "Ridgeway Forge Works",
+      "material": "Steering Knuckle (SK-200)",
+      "material_no": "",
+      "defect_description": "Micro-cracks at stub-axle radius",
+      "qty_affected": null,
+      "date_reported": "2026-01-01"
+    },
+    "text": "8D REPORT - SUPPLIER CORRECTIVE ACTION\nSupplier: Ridgeway Forge Works\nMaterial: Steering Knuckle (SK-200)\nReport reference: EV-S1\n\nD1 - Team\nQuality Manager, Process Engineer, Production Supervisor.\n\nD2 - Problem Description\nIn lot SK-0912, 44 of 300 inspected steering knuckles showed micro-cracks at the stub-axle radius when examined by magnetic particle inspection at the customer.\n\nD3 - Containment Actions\nAll 3,100 knuckles from lots SK-0911 to SK-0913 (1,900 at the supplier, 700 in transit, 500 at the customer) were quarantined and 100% magnetic-particle sorted; 212 were scrapped.\n\nD4 - Root Cause\nMicro-cracks formed because the forging die temperature at the stub-axle radius fell below 180 C after the die lubricant spray time was lengthened, which chilled the surface and caused cracking during forging.\nEvidence: die thermocouple logs show 150-170 C at the radius on the affected shots versus 200 C normally; metallographic sections show cracks starting in surface chill zones; a trial with the original spray time produced 0 cracks in 60 forgings.\n\nD4b - Why the defect escaped detection\nWhy it escaped: final inspection used visual checks, and magnetic particle inspection was done on 1 part per shift; micro-cracks are not visible to the eye and the die surface temperature was not monitored.\n\nD5/D6 - Corrective Action and Implementation\nThe spray-time parameter was locked in a password-protected recipe and an automatic die-temperature interlock stops the press below 190 C. After the change, 5 consecutive lots (300 parts each) were magnetic-particle inspected with 0 cracked parts.\n\nD7 - Preventive Action\nThe process FMEA and control plan were updated for all forging dies, die-temperature interlocks will be installed on the remaining presses, and magnetic particle sampling was raised to 5 parts per lot.\n\nD8 - Closure\nThe supplier requests review of this report."
+  },
+  {
+    "id": "EV-S2",
+    "note": "Clean control: strong report",
+    "planted": [],
+    "human_error_explained": false,
+    "context": {
+      "case_id": "EV-S2",
+      "supplier_name": "Linden Plastics",
+      "material": "Connector Housing (CH-12)",
+      "material_no": "",
+      "defect_description": "Short shots on latch feature",
+      "qty_affected": null,
+      "date_reported": "2026-01-01"
+    },
+    "text": "8D REPORT - SUPPLIER CORRECTIVE ACTION\nSupplier: Linden Plastics\nMaterial: Connector Housing (CH-12)\nReport reference: EV-S2\n\nD1 - Team\nQuality Manager, Process Engineer, Production Supervisor.\n\nD2 - Problem Description\nIn lot CH-4471, 58 of 500 connector housings showed short shots (incomplete filling) on the latch feature during customer incoming inspection.\n\nD3 - Containment Actions\nAll 4,200 housings from lots CH-4470 to CH-4472 (2,500 at the supplier, 1,200 in transit, 500 at the customer) were quarantined and 100% vision sorted; 355 were scrapped.\n\nD4 - Root Cause\nShort shots were caused by a partially blocked hot-runner nozzle on cavity 6 that reduced melt flow; the blockage came from degraded material residue that accumulated because the nozzle purge interval had been extended.\nEvidence: melt-pressure curves for cavity 6 show a 22% lower peak pressure, the disassembled nozzle showed carbon residue, 41 of the 58 short shots came from cavity 6, and after cleaning the pressure returned to normal.\n\nD4b - Why the defect escaped detection\nWhy it escaped: final inspection samples 20 parts per lot at random, and the defective parts were concentrated in cavity 6, which was under-represented in the samples; sampling did not track cavities.\n\nD5/D6 - Corrective Action and Implementation\nThe nozzle purge interval was reset to every 4 hours with an automatic purge cycle, a per-cavity melt-pressure alarm stops the cell when pressure is out of limits, and 6 consecutive lots (500 parts each) showed 0 short shots.\n\nD7 - Preventive Action\nThe FMEA and control plan for all hot-runner moulds were updated and a quarterly nozzle inspection was added to the preventive maintenance plan.\n\nD8 - Closure\nThe supplier requests review of this report."
+  },
+  {
+    "id": "EV-S3",
+    "note": "Clean control: human-error root cause that IS explained at process level (must not be auto-rejected)",
+    "planted": [],
+    "human_error_explained": true,
+    "context": {
+      "case_id": "EV-S3",
+      "supplier_name": "Linden Plastics",
+      "material": "Connector Housing (CH-12)",
+      "material_no": "",
+      "defect_description": "Short shots on latch feature",
+      "qty_affected": null,
+      "date_reported": "2026-01-01"
+    },
+    "text": "8D REPORT - SUPPLIER CORRECTIVE ACTION\nSupplier: Linden Plastics\nMaterial: Connector Housing (CH-12)\nReport reference: EV-S3\n\nD1 - Team\nQuality Manager, Process Engineer, Production Supervisor.\n\nD2 - Problem Description\nIn lot CH-4471, 58 of 500 connector housings showed short shots (incomplete filling) on the latch feature during customer incoming inspection.\n\nD3 - Containment Actions\nAll 4,200 housings from lots CH-4470 to CH-4472 (2,500 at the supplier, 1,200 in transit, 500 at the customer) were quarantined and 100% vision sorted; 355 were scrapped.\n\nD4 - Root Cause\nThe operator loaded a higher-viscosity resin grade because dried and undried boxes and the two grades carry near-identical labels and the hopper loader has no grade verification; the shift handover also had no resin-status check. The process design made this error likely, so the cause is the missing error-proofing, not carelessness.\nEvidence: the material batch record shows grade HV-30 instead of the specified MV-20, melt-flow tests on retained pellets gave 14 g/10 min versus 28 g/10 min specified, and all defective parts came from the 3 hours after the 06:00 shift change.\n\nD4b - Why the defect escaped detection\nWhy it escaped: incoming resin identity was not verified at the machine and final inspection measured only fit, not latch strength, so incomplete latch features were not found until the customer.\n\nD5/D6 - Corrective Action and Implementation\nThe hopper loader now has a barcode scan that blocks loading if the resin grade does not match the work order, and boxes have colour-coded labels. 5 consecutive lots (500 parts each) showed 0 short shots; operators were also briefed on the new procedure.\n\nD7 - Preventive Action\nBarcode grade verification will be extended to all moulding cells, the FMEA and control plan were updated, and a monthly audit of resin handling was added.\n\nD8 - Closure\nThe supplier requests review of this report."
+  },
+  {
+    "id": "EV-W1",
+    "note": "All categories weak",
+    "planted": [
+      "root_cause_adequacy",
+      "root_cause_evidence",
+      "detection_failure",
+      "corrective_action",
+      "preventive_action",
+      "containment"
+    ],
+    "human_error_explained": false,
+    "context": {
+      "case_id": "EV-W1",
+      "supplier_name": "Ridgeway Forge Works",
+      "material": "Steering Knuckle (SK-200)",
+      "material_no": "",
+      "defect_description": "Micro-cracks at stub-axle radius",
+      "qty_affected": null,
+      "date_reported": "2026-01-01"
+    },
+    "text": "8D REPORT - SUPPLIER CORRECTIVE ACTION\nSupplier: Ridgeway Forge Works\nMaterial: Steering Knuckle (SK-200)\nReport reference: EV-W1\n\nD1 - Team\nQuality Manager, Process Engineer, Production Supervisor.\n\nD2 - Problem Description\nIn lot SK-0912, 44 of 300 inspected steering knuckles showed micro-cracks at the stub-axle radius when examined by magnetic particle inspection at the customer.\n\nD3 - Containment Actions\nWe sorted some parts.\n\nD4 - Root Cause\nThe cracks were caused by operator carelessness during forging.\n\nD5/D6 - Corrective Action and Implementation\nAll forging operators will be retrained.\n\nD7 - Preventive Action\nEmployees will be reminded regularly to pay attention.\n\nD8 - Closure\nThe supplier requests review of this report."
+  },
+  {
+    "id": "EV-W2",
+    "note": "No root-cause evidence; vague containment",
+    "planted": [
+      "root_cause_evidence",
+      "containment"
+    ],
+    "human_error_explained": false,
+    "context": {
+      "case_id": "EV-W2",
+      "supplier_name": "Linden Plastics",
+      "material": "Connector Housing (CH-12)",
+      "material_no": "",
+      "defect_description": "Short shots on latch feature",
+      "qty_affected": null,
+      "date_reported": "2026-01-01"
+    },
+    "text": "8D REPORT - SUPPLIER CORRECTIVE ACTION\nSupplier: Linden Plastics\nMaterial: Connector Housing (CH-12)\nReport reference: EV-W2\n\nD1 - Team\nQuality Manager, Process Engineer, Production Supervisor.\n\nD2 - Problem Description\nIn lot CH-4471, 58 of 500 connector housings showed short shots (incomplete filling) on the latch feature during customer incoming inspection.\n\nD3 - Containment Actions\nWe checked some of the parts.\n\nD4 - Root Cause\nShort shots were caused by a partially blocked hot-runner nozzle on cavity 6 that reduced melt flow; the blockage came from degraded material residue that accumulated because the nozzle purge interval had been extended.\n\nD4b - Why the defect escaped detection\nWhy it escaped: final inspection samples 20 parts per lot at random, and the defective parts were concentrated in cavity 6, which was under-represented in the samples; sampling did not track cavities.\n\nD5/D6 - Corrective Action and Implementation\nThe nozzle purge interval was reset to every 4 hours with an automatic purge cycle, a per-cavity melt-pressure alarm stops the cell when pressure is out of limits, and 6 consecutive lots (500 parts each) showed 0 short shots.\n\nD7 - Preventive Action\nThe FMEA and control plan for all hot-runner moulds were updated and a quarterly nozzle inspection was added to the preventive maintenance plan.\n\nD8 - Closure\nThe supplier requests review of this report."
+  },
+  {
+    "id": "EV-W3",
+    "note": "Missing detection analysis; weak prevention",
+    "planted": [
+      "detection_failure",
+      "preventive_action"
+    ],
+    "human_error_explained": false,
+    "context": {
+      "case_id": "EV-W3",
+      "supplier_name": "Ridgeway Forge Works",
+      "material": "Steering Knuckle (SK-200)",
+      "material_no": "",
+      "defect_description": "Micro-cracks at stub-axle radius",
+      "qty_affected": null,
+      "date_reported": "2026-01-01"
+    },
+    "text": "8D REPORT - SUPPLIER CORRECTIVE ACTION\nSupplier: Ridgeway Forge Works\nMaterial: Steering Knuckle (SK-200)\nReport reference: EV-W3\n\nD1 - Team\nQuality Manager, Process Engineer, Production Supervisor.\n\nD2 - Problem Description\nIn lot SK-0912, 44 of 300 inspected steering knuckles showed micro-cracks at the stub-axle radius when examined by magnetic particle inspection at the customer.\n\nD3 - Containment Actions\nAll 3,100 knuckles from lots SK-0911 to SK-0913 (1,900 at the supplier, 700 in transit, 500 at the customer) were quarantined and 100% magnetic-particle sorted; 212 were scrapped.\n\nD4 - Root Cause\nMicro-cracks formed because the forging die temperature at the stub-axle radius fell below 180 C after the die lubricant spray time was lengthened, which chilled the surface and caused cracking during forging.\nEvidence: die thermocouple logs show 150-170 C at the radius on the affected shots versus 200 C normally; metallographic sections show cracks starting in surface chill zones; a trial with the original spray time produced 0 cracks in 60 forgings.\n\nD5/D6 - Corrective Action and Implementation\nThe spray-time parameter was locked in a password-protected recipe and an automatic die-temperature interlock stops the press below 190 C. After the change, 5 consecutive lots (300 parts each) were magnetic-particle inspected with 0 cracked parts.\n\nD7 - Preventive Action\nEmployees will be reminded regularly to pay attention.\n\nD8 - Closure\nThe supplier requests review of this report."
+  },
+  {
+    "id": "EV-W4",
+    "note": "Employee-error cause, retraining-only actions",
+    "planted": [
+      "root_cause_adequacy",
+      "corrective_action",
+      "preventive_action"
+    ],
+    "human_error_explained": false,
+    "context": {
+      "case_id": "EV-W4",
+      "supplier_name": "Linden Plastics",
+      "material": "Connector Housing (CH-12)",
+      "material_no": "",
+      "defect_description": "Short shots on latch feature",
+      "qty_affected": null,
+      "date_reported": "2026-01-01"
+    },
+    "text": "8D REPORT - SUPPLIER CORRECTIVE ACTION\nSupplier: Linden Plastics\nMaterial: Connector Housing (CH-12)\nReport reference: EV-W4\n\nD1 - Team\nQuality Manager, Process Engineer, Production Supervisor.\n\nD2 - Problem Description\nIn lot CH-4471, 58 of 500 connector housings showed short shots (incomplete filling) on the latch feature during customer incoming inspection.\n\nD3 - Containment Actions\nAll 4,200 housings from lots CH-4470 to CH-4472 (2,500 at the supplier, 1,200 in transit, 500 at the customer) were quarantined and 100% vision sorted; 355 were scrapped.\n\nD4 - Root Cause\nThe short shots happened because the machine operator made a mistake.\nEvidence: melt-pressure curves for cavity 6 show a 22% lower peak pressure, the disassembled nozzle showed carbon residue, 41 of the 58 short shots came from cavity 6, and after cleaning the pressure returned to normal.\n\nD4b - Why the defect escaped detection\nWhy it escaped: final inspection samples 20 parts per lot at random, and the defective parts were concentrated in cavity 6, which was under-represented in the samples; sampling did not track cavities.\n\nD5/D6 - Corrective Action and Implementation\nOperators will be retrained on nozzle cleaning.\n\nD7 - Preventive Action\nEmployees will be reminded to be careful.\n\nD8 - Closure\nThe supplier requests review of this report."
+  },
+  {
+    "id": "EV-W5",
+    "note": "Missing detection-failure explanation only",
+    "planted": [
+      "detection_failure"
+    ],
+    "human_error_explained": false,
+    "context": {
+      "case_id": "EV-W5",
+      "supplier_name": "Ridgeway Forge Works",
+      "material": "Steering Knuckle (SK-200)",
+      "material_no": "",
+      "defect_description": "Micro-cracks at stub-axle radius",
+      "qty_affected": null,
+      "date_reported": "2026-01-01"
+    },
+    "text": "8D REPORT - SUPPLIER CORRECTIVE ACTION\nSupplier: Ridgeway Forge Works\nMaterial: Steering Knuckle (SK-200)\nReport reference: EV-W5\n\nD1 - Team\nQuality Manager, Process Engineer, Production Supervisor.\n\nD2 - Problem Description\nIn lot SK-0912, 44 of 300 inspected steering knuckles showed micro-cracks at the stub-axle radius when examined by magnetic particle inspection at the customer.\n\nD3 - Containment Actions\nAll 3,100 knuckles from lots SK-0911 to SK-0913 (1,900 at the supplier, 700 in transit, 500 at the customer) were quarantined and 100% magnetic-particle sorted; 212 were scrapped.\n\nD4 - Root Cause\nMicro-cracks formed because the forging die temperature at the stub-axle radius fell below 180 C after the die lubricant spray time was lengthened, which chilled the surface and caused cracking during forging.\nEvidence: die thermocouple logs show 150-170 C at the radius on the affected shots versus 200 C normally; metallographic sections show cracks starting in surface chill zones; a trial with the original spray time produced 0 cracks in 60 forgings.\n\nD5/D6 - Corrective Action and Implementation\nThe spray-time parameter was locked in a password-protected recipe and an automatic die-temperature interlock stops the press below 190 C. After the change, 5 consecutive lots (300 parts each) were magnetic-particle inspected with 0 cracked parts.\n\nD7 - Preventive Action\nThe process FMEA and control plan were updated for all forging dies, die-temperature interlocks will be installed on the remaining presses, and magnetic particle sampling was raised to 5 parts per lot.\n\nD8 - Closure\nThe supplier requests review of this report."
+  },
+  {
+    "id": "EV-W6",
+    "note": "Vague containment; retraining-only corrective action",
+    "planted": [
+      "containment",
+      "corrective_action"
+    ],
+    "human_error_explained": false,
+    "context": {
+      "case_id": "EV-W6",
+      "supplier_name": "Linden Plastics",
+      "material": "Connector Housing (CH-12)",
+      "material_no": "",
+      "defect_description": "Short shots on latch feature",
+      "qty_affected": null,
+      "date_reported": "2026-01-01"
+    },
+    "text": "8D REPORT - SUPPLIER CORRECTIVE ACTION\nSupplier: Linden Plastics\nMaterial: Connector Housing (CH-12)\nReport reference: EV-W6\n\nD1 - Team\nQuality Manager, Process Engineer, Production Supervisor.\n\nD2 - Problem Description\nIn lot CH-4471, 58 of 500 connector housings showed short shots (incomplete filling) on the latch feature during customer incoming inspection.\n\nD3 - Containment Actions\nWe checked some of the parts.\n\nD4 - Root Cause\nShort shots were caused by a partially blocked hot-runner nozzle on cavity 6 that reduced melt flow; the blockage came from degraded material residue that accumulated because the nozzle purge interval had been extended.\nEvidence: melt-pressure curves for cavity 6 show a 22% lower peak pressure, the disassembled nozzle showed carbon residue, 41 of the 58 short shots came from cavity 6, and after cleaning the pressure returned to normal.\n\nD4b - Why the defect escaped detection\nWhy it escaped: final inspection samples 20 parts per lot at random, and the defective parts were concentrated in cavity 6, which was under-represented in the samples; sampling did not track cavities.\n\nD5/D6 - Corrective Action and Implementation\nOperators will be retrained on nozzle cleaning.\n\nD7 - Preventive Action\nThe FMEA and control plan for all hot-runner moulds were updated and a quarterly nozzle inspection was added to the preventive maintenance plan.\n\nD8 - Closure\nThe supplier requests review of this report."
+  },
+  {
+    "id": "EV-W7",
+    "note": "Plausible root cause but no evidence",
+    "planted": [
+      "root_cause_evidence"
+    ],
+    "human_error_explained": false,
+    "context": {
+      "case_id": "EV-W7",
+      "supplier_name": "Ridgeway Forge Works",
+      "material": "Steering Knuckle (SK-200)",
+      "material_no": "",
+      "defect_description": "Micro-cracks at stub-axle radius",
+      "qty_affected": null,
+      "date_reported": "2026-01-01"
+    },
+    "text": "8D REPORT - SUPPLIER CORRECTIVE ACTION\nSupplier: Ridgeway Forge Works\nMaterial: Steering Knuckle (SK-200)\nReport reference: EV-W7\n\nD1 - Team\nQuality Manager, Process Engineer, Production Supervisor.\n\nD2 - Problem Description\nIn lot SK-0912, 44 of 300 inspected steering knuckles showed micro-cracks at the stub-axle radius when examined by magnetic particle inspection at the customer.\n\nD3 - Containment Actions\nAll 3,100 knuckles from lots SK-0911 to SK-0913 (1,900 at the supplier, 700 in transit, 500 at the customer) were quarantined and 100% magnetic-particle sorted; 212 were scrapped.\n\nD4 - Root Cause\nMicro-cracks formed because the forging die temperature at the stub-axle radius fell below 180 C after the die lubricant spray time was lengthened, which chilled the surface and caused cracking during forging.\n\nD4b - Why the defect escaped detection\nWhy it escaped: final inspection used visual checks, and magnetic particle inspection was done on 1 part per shift; micro-cracks are not visible to the eye and the die surface temperature was not monitored.\n\nD5/D6 - Corrective Action and Implementation\nThe spray-time parameter was locked in a password-protected recipe and an automatic die-temperature interlock stops the press below 190 C. After the change, 5 consecutive lots (300 parts each) were magnetic-particle inspected with 0 cracked parts.\n\nD7 - Preventive Action\nThe process FMEA and control plan were updated for all forging dies, die-temperature interlocks will be installed on the remaining presses, and magnetic particle sampling was raised to 5 parts per lot.\n\nD8 - Closure\nThe supplier requests review of this report."
+  }
+]

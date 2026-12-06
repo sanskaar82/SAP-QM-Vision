@@ -1,0 +1,3 @@
+supplier_id,material,inspection_date,lot_number,inspected_qty,defective_qty,defect_type,defect_description
+SUP-001,Brake Assembly,2026-03-06,BA-2603-A,500,41,Surface Crack,Surface cracks on brake assembly mounting flange
+SUP-001,Brake Assembly,2026-03-20,BA-2603-B,500,36,Surface Crack,Cracks on flange surface of brake assembly

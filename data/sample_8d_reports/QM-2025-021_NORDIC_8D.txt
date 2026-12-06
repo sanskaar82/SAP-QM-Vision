@@ -1,0 +1,30 @@
+8D REPORT - SUPPLIER CORRECTIVE ACTION
+Supplier: Nordic Fasteners GmbH
+Material: M10 Flange Bolt (FB-M10-88)
+Quality Case: QM-2025-021
+Supplier 8D No.: NFG-8D-1180
+Report Date: 2026-01-16
+
+D1 - Team
+Quality Manager, Thread-Rolling Operator, Tooling Engineer.
+
+D2 - Problem Description
+Thread damage (flattened thread crests) was found on 17 of 200 inspected M10 flange bolts of lot FB-2510-D on 2025-12-02.
+
+D3 - Containment Actions
+Lot FB-2510-D (12,000 pieces) was blocked. 100% optical sorting was performed and 940 bolts were scrapped. Lots FB-2510-C and FB-2510-E were sampled with 0 defects found.
+
+D4 - Root Cause
+The thread-rolling die had exceeded its wear limit. Die life was tracked by calendar time and not by pieces produced, so the die ran for approximately 310,000 pieces against the 250,000 piece limit. Die measurements confirmed worn thread form. The final gauge check was performed at the start of the shift only, so wear that progressed during the shift was not detected.
+
+D5 - Corrective Action
+Die life is now tracked by piece counter with an automatic stop at 240,000 pieces. A thread gauge check every 2 hours was introduced.
+
+D6 - Implementation
+Piece counter stops were installed on 2026-01-12.
+
+D7 - Preventive Action
+The control plan and die-change work instruction were updated. A die inventory with piece counts was introduced.
+
+D8 - Closure
+Results of the next three lots are to be provided to the customer.
